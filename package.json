@@ -1,7 +1,7 @@
 {
-  "name": "drizzle-include",
+  "name": "drizzle-with",
   "version": "0.0.0",
-  "description": "Build typed Drizzle relational query with objects from relation path tuples.",
+  "description": "Build typed Drizzle relational query `with` objects from relation path tuples.",
   "license": "MIT",
   "files": [
     "dist"

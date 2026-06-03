@@ -1,11 +1,11 @@
-# drizzle-include
+# drizzle-with
 
 Create Drizzle relational query `with` objects from typed relation path tuples.
 
 ## Usage
 
 ```ts
-import { drizzleWith } from "drizzle-include";
+import { drizzleWith } from "drizzle-with";
 
 const usersWith = drizzleWith(db).users.with({
   posts: {
@@ -51,7 +51,7 @@ The generated value is:
 Use `createWithParser` when you already have a Drizzle `with` type or do not need the `db.query` helper shape.
 
 ```ts
-import { createWithParser } from "drizzle-include";
+import { createWithParser } from "drizzle-with";
 
 const usersWith = createWithParser({
   posts: {
@@ -90,7 +90,7 @@ const usersWith = createWithParser<UserWith>()({
 ## Types
 
 ```ts
-import type { ParsedWith, RelationPath, WithParser, WithTemplate } from "drizzle-include";
+import type { ParsedWith, RelationPath, WithParser, WithTemplate } from "drizzle-with";
 ```
 
 ## Development
