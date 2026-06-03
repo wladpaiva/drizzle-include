@@ -1,16 +1,16 @@
-# drizzle-with
+# drizzle-include
 
 Create Drizzle relational query `with` objects from typed relation path tuples.
 
 The API is inspired by the `include` field from the Stripe API, where clients can
 request optional nested values that are not returned by default. In the same
-spirit, `drizzle-with` lets callers request only the relation paths they need
+spirit, `drizzle-include` lets callers request only the relation paths they need
 while the library turns those paths into the Drizzle `with` object.
 
 ## Usage
 
 ```ts
-import { drizzleWith } from "drizzle-with";
+import { drizzleWith } from "drizzle-include";
 
 const usersWith = drizzleWith(db).users.with({
   posts: {
@@ -56,7 +56,7 @@ The generated value is:
 Use `createWithParser` when you already have a Drizzle `with` type or do not need the `db.query` helper shape.
 
 ```ts
-import { createWithParser } from "drizzle-with";
+import { createWithParser } from "drizzle-include";
 
 const usersWith = createWithParser({
   posts: {
@@ -95,7 +95,7 @@ const usersWith = createWithParser<UserWith>()({
 ## Types
 
 ```ts
-import type { ParsedWith, RelationPath, WithParser, WithTemplate } from "drizzle-with";
+import type { ParsedWith, RelationPath, WithParser, WithTemplate } from "drizzle-include";
 ```
 
 ## Development

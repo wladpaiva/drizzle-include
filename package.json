@@ -1,8 +1,22 @@
 {
-  "name": "drizzle-with",
-  "version": "0.0.0",
+  "name": "drizzle-include",
+  "version": "0.1.0",
   "description": "Build typed Drizzle relational query `with` objects from relation path tuples.",
+  "keywords": [
+    "drizzle",
+    "drizzle-orm",
+    "relations",
+    "typescript"
+  ],
+  "homepage": "https://github.com/wladpaiva/drizzle-include#readme",
+  "bugs": {
+    "url": "https://github.com/wladpaiva/drizzle-include/issues"
+  },
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wladpaiva/drizzle-include.git"
+  },
   "files": [
     "dist"
   ],
@@ -20,8 +34,7 @@
     "dev": "vp pack --watch",
     "test": "vp test",
     "check": "vp check",
-    "prepublishOnly": "vp run build",
-    "prepare": "vp config"
+    "prepublishOnly": "vp run build"
   },
   "devDependencies": {
     "@types/node": "^25.6.2",

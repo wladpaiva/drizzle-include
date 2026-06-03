@@ -1,6 +1,6 @@
-# Drizzle With
+# Drizzle Include
 
-Drizzle With defines the language for turning relation path requests into Drizzle relational query input.
+Drizzle Include defines the language for turning relation path requests into Drizzle relational query input.
 
 ## Language
 
