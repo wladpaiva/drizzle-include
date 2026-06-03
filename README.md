@@ -2,6 +2,11 @@
 
 Create Drizzle relational query `with` objects from typed relation path tuples.
 
+The API is inspired by the `include` field from the Stripe API, where clients can
+request optional nested values that are not returned by default. In the same
+spirit, `drizzle-with` lets callers request only the relation paths they need
+while the library turns those paths into the Drizzle `with` object.
+
 ## Usage
 
 ```ts
